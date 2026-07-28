@@ -19,7 +19,7 @@
   },
   "license": "UNLICENSED",
   "devDependencies": {
-    "@playwright/test": "1.61.1",
+    "@playwright/test": "1.62.0",
     "@sentry/browser": "10.65.0",
     "esbuild": "0.28.1",
     "html-validate": "11.5.6",
